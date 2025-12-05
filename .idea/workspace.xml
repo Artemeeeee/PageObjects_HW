@@ -6,7 +6,8 @@
   <component name="ChangeListManager">
     <list default="true" id="d317357a-3882-4c3a-87ed-10612e361a58" name="Changes" comment="branch made">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Pages/test_pages.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_pages.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Pages/registration_page.py" beforeDir="false" afterPath="$PROJECT_DIR$/Pages/registration_page.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_pages.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_pages.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -23,26 +24,26 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="main" />
+        <entry key="$PROJECT_DIR$" value="mid-level-step-objects" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "Artemeeeee"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Artemeeeee&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/Artemeeeee/PageObjects_HW.git",
-    "accountId": "96d416ff-67f2-444d-81dc-c30eab2f0df1"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Artemeeeee/PageObjects_HW.git&quot;,
+    &quot;accountId&quot;: &quot;96d416ff-67f2-444d-81dc-c30eab2f0df1&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 5
-}]]></component>
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
   <component name="ProjectId" id="36NVOmYah9iZo2xSeuc1OZKHqsU" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="1" id="Add" />
@@ -61,7 +62,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "mid-level-step-objects",
+    "git-widget-placeholder": "high-level-step-objects",
     "last_opened_file_path": "C:/Users/a.shmakov/PycharmProjects/QA_guru/PageObjects_HW"
   }
 }]]></component>
@@ -205,6 +206,17 @@
     </task>
     <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="branch made" />
